@@ -5,3 +5,8 @@ Today I learned about HTML, GitHub, and Gameof5. The link to the lesson is [here
 ### Day 2 - CSS
 
 Today I learned about CSS. The link to the lesson is [here](https://gameof5.com/d.html#!#modallesson). We created very basic code using CSS (inline, internal, and external styles) and publishing it through GitHub pages. Here is my [page](https://jessicaqren.github.io/work/). The example is [here](https://mdjhoel.github.io/apicourse/day2.html).
+
+### Day 3 - Materialized CSS
+
+Today I learned about Materialized CSS. The link to the lesson is [here](https://gameof5.com/d.html#!#modallesson). We created webpages fast using [Materialized CSS](https://materializecss.com/) and publishing it through GitHub pages. Here is my [code](https://github.com/JessicaQRen/work/blob/main/Covid-19%20Map%20Project). The example is [here](https://mdjhoel.github.io/apicourse/day3.html).
+
